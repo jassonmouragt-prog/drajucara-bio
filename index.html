@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dra. Juçara Cezario | Mulher, saúde, bem-estar & Cia</title>
+<meta name="description" content="Dra. Juçara Cezario — médica ginecologista há mais de 30 anos. Consultas, Jornadas Plenna, Intimus Fênix e livros.">
+<meta name="theme-color" content="#FFF9F4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#4A0F17;--wine:#7A1A23;--red:#A3262C;--copper:#C26A35;--gold:#C9963F;--gold2:#E9C77B;--cream:#FFF9F4;--blush:#FCF2E9;--sand:#EFDCCB;--ink:#2A0B10;--muted:#7d5e52}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:480px;margin:0 auto;position:relative}
+#embers{position:fixed;inset:0;pointer-events:none;z-index:1}
+main{position:relative;z-index:2}
+.gold-text{background:linear-gradient(100deg,var(--copper),var(--gold2) 45%,var(--copper) 70%,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* INTRO */
+#intro{position:fixed;inset:0;z-index:100;background:var(--cream);display:flex;align-items:center;justify-content:center;transition:clip-path 1.1s cubic-bezier(.77,0,.18,1);clip-path:circle(150% at 50% 50%)}
+#intro.out{clip-path:circle(0% at 50% 45%)}
+#intro .lg{position:relative;width:250px;overflow:hidden;clip-path:inset(0 0 100% 0);animation:lgin 1.3s .2s cubic-bezier(.77,0,.18,1) forwards}
+#intro .lg img{width:100%;transform:scale(1.15);animation:lgz 2.4s .2s cubic-bezier(.2,.7,.2,1) forwards}
+#intro .lg:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.85) 50%,transparent 65%);transform:translateX(-120%);animation:sweep 1.2s 1.4s ease-in-out forwards}
+@keyframes lgin{to{clip-path:inset(0 0 0 0)}}
+@keyframes lgz{to{transform:none}}
+@keyframes sweep{to{transform:translateX(120%)}}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;background:rgba(255,249,244,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(122,26,35,.08)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:12.5px;letter-spacing:.04em;color:var(--deep)}
+.logo img{width:46px;height:auto}
+.logo span{font-weight:300}
+.badge{display:flex;align-items:center;gap:7px;font-size:10.5px;font-weight:600;color:var(--wine);background:#fff;padding:7px 11px;border-radius:99px;box-shadow:0 2px 10px rgba(74,15,23,.08)}
+.badge i{width:7px;height:7px;border-radius:50%;background:#2DB66B;position:relative}
+.badge i:after{content:"";position:absolute;inset:0;border-radius:50%;background:#2DB66B;animation:ping 1.6s infinite}
+@keyframes ping{to{transform:scale(2.8);opacity:0}}
+
+/* HERO */
+.hero{padding:24px 20px 6px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--copper);margin-bottom:16px}
+.kicker:before{content:"";width:22px;height:1.5px;background:var(--copper)}
+.photo-wrap{position:relative;perspective:900px;margin:0 0 26px}
+.photo{position:relative;border-radius:200px 200px 26px 26px;overflow:hidden;aspect-ratio:4/4.6;transform-style:preserve-3d;transition:transform .25s ease-out;box-shadow:0 30px 60px -25px rgba(74,15,23,.55);clip-path:inset(100% 0 0 0 round 200px 200px 26px 26px)}
+.photo.in{animation:reveal 1.4s cubic-bezier(.77,0,.18,1) forwards}
+@keyframes reveal{to{clip-path:inset(0 0 0 0 round 200px 200px 26px 26px)}}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;transform:scale(1.25);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.photo.in img{transform:scale(1.02)}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(74,15,23,.5))}
+.photo:before{content:"";position:absolute;inset:-2px;border-radius:inherit;z-index:2;pointer-events:none;box-shadow:inset 0 0 0 2px rgba(233,199,123,.6)}
+.seal{position:absolute;right:-6px;top:-14px;width:104px;height:104px;z-index:3;filter:drop-shadow(0 8px 18px rgba(74,15,23,.3))}
+.seal .ring{animation:spin 16s linear infinite;transform-origin:50% 50%}
+.seal text{font-size:9.4px;font-weight:700;letter-spacing:.2em;fill:var(--gold2);text-transform:uppercase}
+.seal .num{font-size:30px;font-weight:900;fill:#fff;letter-spacing:-.04em}
+.seal .lbl{font-size:7.5px;font-weight:700;fill:var(--gold2);letter-spacing:.18em}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;z-index:4;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:9px 13px;border-radius:14px;font-size:11px;font-weight:700;color:var(--deep);display:flex;align-items:center;gap:8px;box-shadow:0 12px 24px -10px rgba(74,15,23,.4);animation:float 5s ease-in-out infinite}
+.chip small{display:block;font-weight:500;font-size:9.5px;color:var(--muted)}
+.chip .ic{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,var(--red),var(--copper));color:#fff;font-size:14px}
+.chip.c1{left:-8px;bottom:70px}
+.chip.c2{right:-6px;bottom:-14px;animation-delay:-2.5s}
+.chip.c2 .ic{background:linear-gradient(135deg,var(--gold),var(--gold2))}
+@keyframes float{50%{transform:translateY(-9px)}}
+h1{font-size:clamp(38px,11vw,50px);line-height:.95;font-weight:900;letter-spacing:-.035em;color:var(--deep)}
+h1 .l{display:inline-block;transform:translateY(110%);opacity:0}
+h1.go .l{animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+h1 .line{display:block;overflow:hidden;padding-bottom:4px}
+h1 em{font-style:normal}h1 em .l{background:linear-gradient(180deg,var(--gold),var(--copper) 60%,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes up{to{transform:none;opacity:1}}
+.role{margin-top:14px;font-size:13px;color:var(--muted);line-height:1.55}
+.role b{color:var(--wine)}
+.creds{margin-top:10px;font-size:10.5px;letter-spacing:.12em;font-weight:600;color:var(--gold);text-transform:uppercase}
+
+/* MENU TILES */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:26px 20px 0}
+.tile{position:relative;overflow:hidden;border-radius:20px;padding:16px 14px 14px;background:#fff;box-shadow:0 10px 26px -18px rgba(74,15,23,.45);display:flex;flex-direction:column;gap:22px;transition:transform .3s}
+.tile:active{transform:scale(.97)}
+.tile .ti{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--blush)}
+.tile .ti svg{width:19px;height:19px;stroke:var(--red);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-size:14px;color:var(--deep);display:block}
+.tile small{font-size:10.5px;color:var(--muted)}
+.tile .go{position:absolute;right:14px;top:16px;color:var(--copper);font-weight:700;transition:transform .3s}
+.tile:hover .go{transform:translate(3px,3px)}
+.tile.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px;background:linear-gradient(120deg,var(--gold2),#f6e3bd)}
+.tile.wide .ti{background:#fff8}
+.tile.dark{background:linear-gradient(140deg,var(--deep),var(--wine))}
+.tile.dark b{color:#fff}.tile.dark small{color:#e8c9bd}.tile.dark .ti{background:rgba(255,255,255,.1)}.tile.dark .ti svg{stroke:var(--gold2)}.tile.dark .go{color:var(--gold2)}
+
+/* STATEMENT */
+.statement{padding:44px 20px 6px}
+.statement p{font-size:28px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:#e3d2c2}
+.statement p .w{transition:color .5s}
+.statement p .w.lit{color:var(--deep)}
+.key{position:relative;white-space:nowrap}
+.key svg{position:absolute;left:-3%;bottom:-10px;width:106%;height:16px;overflow:visible}
+.key path{fill:none;stroke:var(--gold);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 1.2s .3s cubic-bezier(.6,0,.3,1)}
+.statement.on .key path{stroke-dashoffset:0}
+.statement small{display:block;margin-top:18px;font-size:12px;color:var(--muted);letter-spacing:.04em}
+
+/* MARQUEE */
+.mq{margin:40px 0 20px;position:relative;height:140px}
+.band{position:absolute;left:-10%;width:120%;overflow:hidden;padding:13px 0;white-space:nowrap;animation:wave 6s ease-in-out infinite}
+.band.a{top:16px;background:var(--deep);transform:rotate(-4deg);z-index:2}
+.band.b{top:60px;background:linear-gradient(90deg,var(--copper),var(--gold),var(--copper));transform:rotate(3deg);animation-delay:-3s}
+.track{display:inline-flex;gap:24px;align-items:center;animation:mq 28s linear infinite;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:.05em}
+.band.a .track{color:var(--gold2)}
+.band.b .track{color:#fff;animation-direction:reverse;animation-duration:32s}
+.band:hover .track{animation-play-state:paused}
+.track i{font-style:normal;display:inline-block;animation:spin 6s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes wave{50%{margin-top:6px}}
+
+/* SECTIONS */
+section.s{padding:34px 20px;scroll-margin-top:70px}
+.eyebrow{font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--copper);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.eyebrow b{font-weight:800;color:var(--gold)}
+h2{font-size:30px;line-height:1.05;font-weight:900;letter-spacing:-.03em;color:var(--deep);margin-bottom:12px}
+h2 em{font-style:normal}
+.lead{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:20px}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{border-radius:22px;padding:18px;background:#fff;position:relative;overflow:hidden;box-shadow:0 10px 30px -18px rgba(74,15,23,.35)}
+.card .n{font-size:11px;font-weight:700;color:var(--gold)}
+.card h3{font-size:14.5px;font-weight:800;color:var(--deep);margin:26px 0 6px;letter-spacing:-.01em}
+.card p{font-size:12px;line-height:1.5;color:var(--muted)}
+.card.big{grid-column:1/-1;background:linear-gradient(150deg,var(--deep),var(--wine));color:var(--cream);min-height:190px}
+.card.big h3{color:#fff;font-size:22px;margin-top:56px}
+.card.big p{color:#e3c7bb}
+.card.big .n{color:var(--gold2)}
+.card.wide{grid-column:1/-1}
+.ripple{position:absolute;right:-40px;top:-40px;width:200px;height:200px}
+.ripple i{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--gold2);opacity:0;animation:rip 4s infinite}
+.ripple i:nth-child(2){animation-delay:1.3s}.ripple i:nth-child(3){animation-delay:2.6s}
+.ripple b{position:absolute;inset:70px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--gold2),var(--copper) 60%,var(--red));box-shadow:0 0 40px rgba(194,106,53,.8)}
+@keyframes rip{0%{transform:scale(.35);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+.info{display:flex;gap:10px;align-items:flex-start;background:var(--blush);border-radius:16px;padding:14px;margin-top:12px;font-size:12px;color:var(--wine);line-height:1.5}
+.info svg{width:20px;height:20px;flex:none;stroke:var(--copper);fill:none;stroke-width:1.8}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:14px;padding:15px;border-radius:16px;font-weight:800;font-size:14px;color:#fff;background:linear-gradient(120deg,var(--red),var(--copper));box-shadow:0 12px 26px -12px rgba(163,38,44,.7);position:relative;overflow:hidden}
+.btn:before{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);animation:shine 3.4s infinite}
+.btn svg{width:19px;height:19px;fill:#fff}
+.btn.ghost{background:#fff;color:var(--wine);box-shadow:inset 0 0 0 1.5px rgba(122,26,35,.18)}
+.btn.ghost svg{fill:#25D366}
+.btn.sm{padding:11px;font-size:12.5px;margin-top:12px;border-radius:13px}
+
+/* PLENNA */
+.plenna-logo{border-radius:22px;overflow:hidden;background:#FCF2E9;box-shadow:0 10px 30px -18px rgba(74,15,23,.35);margin-bottom:14px}
+.plenna-logo img{width:100%}
+.jlist{display:flex;flex-direction:column;gap:10px}
+.jr{background:#fff;border-radius:20px;box-shadow:0 10px 26px -18px rgba(74,15,23,.4);overflow:hidden}
+.jr summary{list-style:none;display:flex;align-items:center;gap:14px;padding:16px;cursor:pointer}
+.jr summary::-webkit-details-marker{display:none}
+.jr .tag{width:50px;height:50px;border-radius:15px;flex:none;display:grid;place-items:center;font-weight:900;font-size:15px;color:#fff;background:linear-gradient(140deg,var(--wine),var(--red))}
+.jr:nth-child(2) .tag{background:linear-gradient(140deg,var(--copper),var(--gold))}
+.jr:nth-child(3) .tag{background:linear-gradient(140deg,var(--gold),var(--gold2));color:var(--deep)}
+.jr:nth-child(4) .tag{background:linear-gradient(140deg,var(--deep),var(--wine))}
+.jr b{display:block;font-size:14px;color:var(--deep)}
+.jr small{font-size:11px;color:var(--muted)}
+.jr .pl{margin-left:auto;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--blush);color:var(--wine);font-weight:700;transition:transform .35s}
+.jr[open] .pl{transform:rotate(45deg)}
+.jr .body{padding:0 16px 16px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+
+/* PRODUTOS */
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(163,38,44,.15)}}
+
+/* LIVROS */
+.links{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.lk{display:flex;align-items:center;gap:14px;background:#fff;padding:14px 16px;border-radius:18px;box-shadow:0 8px 24px -16px rgba(74,15,23,.4);transition:transform .3s}
+.lk:hover{transform:translateX(4px)}
+.lk .ic{width:44px;height:44px;border-radius:14px;flex:none;display:grid;place-items:center;background:var(--blush)}
+.lk .ic svg{width:22px;height:22px;stroke:var(--wine);fill:none;stroke-width:1.7}
+.lk b{display:block;font-size:13.5px;color:var(--deep)}
+.lk small{font-size:11px;color:var(--muted)}
+.lk .ar{margin-left:auto;font-size:18px;color:var(--copper);transition:transform .3s}
+.lk:hover .ar{transform:translateX(4px) rotate(-45deg)}
+
+/* CTA */
+.cta{margin:20px 20px 30px;padding:34px 22px 28px;border-radius:30px;background:radial-gradient(circle at 80% 0%,#8f2430,var(--deep) 60%);color:var(--cream);text-align:center;position:relative;overflow:hidden}
+.cta h2{color:#fff;font-size:28px}
+.cta p{font-size:13px;color:#e8cdc1;margin:0 0 22px;line-height:1.55}
+.wa{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(120deg,var(--gold),var(--gold2),var(--gold));color:var(--deep);font-weight:800;font-size:15px;padding:18px;border-radius:18px;overflow:hidden;isolation:isolate;box-shadow:0 14px 30px -10px rgba(201,150,63,.6)}
+.wa:before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:shine 3s infinite;z-index:1}
+.wa svg{width:22px;height:22px;fill:var(--deep);animation:wig 2.4s infinite;position:relative;z-index:2}
+.wa span{position:relative;z-index:2}
+@keyframes shine{0%,60%{left:-80%}100%{left:130%}}
+@keyframes wig{0%,70%,100%{transform:rotate(0)}75%{transform:rotate(-14deg)}85%{transform:rotate(12deg)}92%{transform:rotate(-6deg)}}
+.cta .num{margin-top:14px;font-size:12px;color:#e3c7bb;letter-spacing:.06em}
+.cta .num b{color:var(--gold2)}
+
+footer{padding:30px 20px 110px;text-align:center;font-size:11px;color:#9a7c6e;line-height:1.9}
+footer img{width:150px;margin:0 auto 10px}
+footer a{color:var(--wine);font-weight:600}
+
+.fab{position:fixed;right:max(18px,calc(50% - 222px));bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 26px -6px rgba(0,0,0,.35);transform:scale(0) rotate(-90deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.fab.show{transform:none}
+.fab svg{width:28px;height:28px;fill:#fff}
+.fab:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ping 2s infinite}
+
+.rv{opacity:0;transform:translateY(34px);filter:blur(10px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s}
+.rv.in{opacity:1;transform:none;filter:none}
+.sub{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;margin:8px 0 14px}
+.sub .sublogo{width:96px;border-radius:16px;box-shadow:0 10px 24px -16px rgba(74,15,23,.5)}
+.sub h3{font-size:19px;font-weight:900;color:var(--deep);letter-spacing:-.02em}
+.sub p{font-size:12px;color:var(--muted);line-height:1.5;margin-top:3px}
+.sub .motto{display:block;margin-top:6px;font-size:11.5px;color:var(--red);font-style:italic}
+.new{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--red);padding:4px 8px;border-radius:6px;margin-bottom:6px;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(163,38,44,.15)}}
+.plist{display:flex;flex-direction:column;gap:10px}
+.pc{background:#fff;border-radius:20px;box-shadow:0 10px 26px -18px rgba(74,15,23,.4);overflow:hidden}
+.pc summary{list-style:none;display:flex;align-items:center;gap:14px;padding:12px 14px;cursor:pointer}
+.pc summary::-webkit-details-marker{display:none}
+.pc summary img{width:62px;height:76px;object-fit:cover;border-radius:12px;background:#f2eeea;flex:none}
+.pc small{display:block;font-size:10.5px;color:var(--muted)}
+.pc b{display:block;font-size:15px;color:var(--deep);margin:2px 0}
+.price{font-weight:800;font-size:13px;color:var(--red)}
+.pl{margin-left:auto;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--blush);color:var(--wine);font-weight:700;transition:transform .35s;flex:none}
+details[open] .pl{transform:rotate(45deg)}
+.pc .body{padding:0 16px 16px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.pc .body i{color:var(--wine);font-style:normal;font-weight:700}
+.kit{margin-top:14px;padding:22px 18px;border-radius:26px;text-align:center;background:radial-gradient(circle at 50% 0%,#8f2430,var(--deep) 70%);color:#fff;position:relative;overflow:hidden}
+.kimgs{display:flex;justify-content:center;gap:6px;margin-bottom:14px}
+.kimgs img{width:58px;height:72px;object-fit:cover;border-radius:12px;border:2px solid rgba(233,199,123,.5);animation:float 5s ease-in-out infinite}
+.kimgs img:nth-child(2){animation-delay:-1.2s}.kimgs img:nth-child(3){animation-delay:-2.4s}.kimgs img:nth-child(4){animation-delay:-3.6s}
+.kit small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.kit h3{font-size:20px;font-weight:900;margin:4px 0}
+.kit p{font-size:12px;color:#e8cdc1}
+.kp{margin:12px 0 14px;display:flex;justify-content:center;align-items:baseline;gap:10px}
+.kp s{font-size:13px;color:#cfa99c}.kp b{font-size:28px;font-weight:900;color:var(--gold2)}
+.ebook{display:flex;align-items:center;gap:14px;padding:16px;border-radius:20px;background:linear-gradient(120deg,var(--gold2),#f6e3bd);margin-bottom:22px;position:relative;overflow:hidden}
+.ebook:before{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:shine 3.4s infinite}
+.ebook .free{writing-mode:vertical-rl;transform:rotate(180deg);font-size:10px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:var(--red);padding:10px 6px;border-radius:8px}
+.ebook small{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wine)}
+.ebook b{display:block;font-size:16px;color:var(--deep)}
+.ebook p{font-size:11.5px;color:var(--wine)}
+.ebook .dl{margin-left:auto;width:38px;height:38px;border-radius:50%;background:var(--deep);color:var(--gold2);display:grid;place-items:center;font-weight:800;animation:bob 1.6s ease-in-out infinite;flex:none}
+@keyframes bob{50%{transform:translateY(4px)}}
+h4{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--wine);margin:6px 0 10px}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.opts span{font-size:11.5px;padding:8px 12px;border-radius:12px;background:#fff;color:var(--muted);box-shadow:0 6px 16px -12px rgba(74,15,23,.5)}
+.opts b{color:var(--deep)}
+.hs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px 26px;padding:4px 20px 14px;scrollbar-width:none}
+.hs::-webkit-scrollbar{display:none}
+.tc{flex:0 0 46%;scroll-snap-align:start;background:#fff;border-radius:20px;padding:10px;box-shadow:0 10px 24px -18px rgba(74,15,23,.45);display:flex;flex-direction:column;gap:4px}
+.tc img{width:100%;height:150px;object-fit:cover;border-radius:14px;margin-bottom:4px}
+.tc small{font-size:10px;font-weight:700;color:var(--copper)}
+.tc b{font-size:15px;color:var(--deep)}
+.tc p{font-size:11px;color:var(--muted);line-height:1.45;flex:1}
+.tb{display:flex;gap:6px;margin-top:6px}
+.tb a{flex:1;text-align:center;font-size:11px;font-weight:800;padding:8px 4px;border-radius:10px;background:var(--blush);color:var(--wine)}
+.tb a:last-child{background:linear-gradient(120deg,var(--red),var(--copper));color:#fff}
+.eps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ep{background:#fff;border-radius:18px;padding:8px 8px 12px;box-shadow:0 10px 24px -18px rgba(74,15,23,.45);display:flex;flex-direction:column;gap:3px;transition:transform .3s}
+.ep:hover{transform:translateY(-4px)}
+.ep img{width:100%;height:110px;object-fit:cover;border-radius:12px;margin-bottom:4px}
+.ep b{font-size:13px;color:var(--deep)}
+.ep p{font-size:10px;color:var(--muted);line-height:1.35;flex:1}
+.ep span{font-size:10.5px;font-weight:800;color:var(--red)}
+.soon{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.soon div{border:1.5px dashed rgba(201,150,63,.6);border-radius:16px;padding:12px}
+.soon small{font-size:9.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--copper)}
+.soon b{display:block;font-size:13px;color:var(--deep);margin-top:2px}
+.bk{display:grid;grid-template-columns:92px 1fr;gap:14px;background:#fff;border-radius:22px;padding:14px;box-shadow:0 12px 30px -18px rgba(74,15,23,.45);margin-top:12px}
+.cover{height:132px;border-radius:6px 12px 12px 6px;display:flex;align-items:flex-end;padding:10px 8px;color:#fff;font-weight:900;font-size:12px;line-height:1.1;box-shadow:inset 6px 0 0 rgba(0,0,0,.18),0 12px 20px -10px rgba(74,15,23,.6);position:relative;overflow:hidden;transform:perspective(500px) rotateY(-12deg);transition:transform .5s}
+.bk:hover .cover{transform:perspective(500px) rotateY(0)}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%);animation:sweep 4s infinite}
+.cover.c1{background:linear-gradient(160deg,var(--copper),var(--red))}
+.cover.c2{background:linear-gradient(160deg,var(--wine),var(--deep))}
+.cover.c2 span{color:var(--gold2)}
+.bi small{font-size:10.5px;color:var(--copper);font-weight:600;display:block}
+.bi h3{font-size:16px;font-weight:900;color:var(--deep);margin:3px 0}
+.bi>p{font-size:12px;color:var(--muted);line-height:1.5;margin-top:6px}
+.bi details{margin-top:6px;font-size:12px;color:var(--muted);line-height:1.5}
+.bi summary{cursor:pointer;font-weight:700;color:var(--wine);font-size:11.5px}
+.bi details p{margin-top:6px}
+</style>
+</head>
+<body class="lock">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa-i" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-1.6-.8-2.7-1.5-3.8-3.3-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6 1.9.8 2.7.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></symbol>
+</defs></svg>
+
+<div id="intro"><div class="lg"><img src="dj.webp" alt="Dra. Juçara Cezario"></div></div>
+<canvas id="embers"></canvas>
+
+<main class="wrap">
+<nav>
+  <a href="#" class="logo"><img src="dj-mono.webp" alt=""><div>Dra. Juçara <span>Cezario</span></div></a>
+  <div class="badge"><i></i>Agenda aberta</div>
+</nav>
+
+<header class="hero">
+  <div class="kicker">Mulher, saúde, bem-estar &amp; Cia</div>
+  <div class="photo-wrap">
+    <svg class="seal" viewBox="0 0 120 120">
+      <defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7A1A23"/><stop offset="1" stop-color="#4A0F17"/></linearGradient>
+      <path id="cp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+      <circle cx="60" cy="60" r="58" fill="url(#sg)"/>
+      <circle cx="60" cy="60" r="34" fill="none" stroke="#E9C77B" stroke-opacity=".4"/>
+      <g class="ring"><text><textPath href="#cp">Protagonismo · Saúde · Mulher ·&#160;</textPath></text></g>
+      <text class="num" x="60" y="64" text-anchor="middle">30+</text>
+      <text class="lbl" x="60" y="77" text-anchor="middle">ANOS</text>
+    </svg>
+    <div class="photo" id="photo"><img src="foto.webp" alt="Dra. Juçara Cezario em seu consultório"></div>
+    <div class="chip c1"><div class="ic">♀</div><div>Ginecologia<small>Clínica e integrativa</small></div></div>
+    <div class="chip c2"><div class="ic">✦</div><div>Atendimento<small>Presencial e on-line</small></div></div>
+  </div>
+  <h1 id="name"><span class="line">Juçara</span><span class="line"><em>Cezario</em></span></h1>
+  <p class="role"><b>Médica ginecologista</b> há mais de 30 anos transformando a vida de mulheres e casais. Escritora e mentora.</p>
+  <p class="creds">CRM 52602479 · RQE 17118</p>
+</header>
+
+<div class="tiles">
+  <a class="tile dark rv" href="#consultas"><span class="go">↘</span><div class="ti"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></div><div><b>Consultas</b><small>Agende a sua</small></div></a>
+  <a class="tile rv" href="#jornadas"><span class="go">↘</span><div class="ti"><svg viewBox="0 0 24 24"><path d="M4 19c4-1 5-7 8-7s4 6 8 7"/><circle cx="12" cy="6" r="2.5"/></svg></div><div><b>Jornadas Plenna</b><small>Cuidado contínuo</small></div></a>
+  <a class="tile rv" href="#produtos"><span class="go">↘</span><div class="ti"><svg viewBox="0 0 24 24"><path d="M9 3h6v4l2 3v10a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V10l2-3z"/><path d="M7 13h10"/></svg></div><div><b>Produtos</b><small>Intimus Fênix, chás…</small></div></a>
+  <a class="tile rv" href="#livros"><span class="go">↘</span><div class="ti"><svg viewBox="0 0 24 24"><path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z"/></svg></div><div><b>Livros</b><small>Fênix Book</small></div></a>
+  <a class="tile wide rv" href="#pausando"><span class="go">↘</span><div class="ti"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg></div><div><b>E-book grátis</b><small>Momento de Pausar: chás e escalda-pés</small></div></a>
+</div>
+
+<section class="statement" id="stmt">
+  <p data-words>Cuidar da sua saúde é um ato de <span class="key">protagonismo.<svg viewBox="0 0 200 16" preserveAspectRatio="none"><path d="M3 11 C50 3 110 3 197 9"/></svg></span></p>
+  <small class="rv">Uma abordagem centrada em você, em cada fase da vida.</small>
+</section>
+
+<div class="mq">
+  <div class="band a"><div class="track" id="t1"></div></div>
+  <div class="band b"><div class="track" id="t2"></div></div>
+</div>
+
+<section class="s" id="consultas">
+  <div class="eyebrow rv">01 · Consultas</div>
+  <h2 class="rv">Consulta <em class="gold-text">ginecológica</em></h2>
+  <p class="lead rv">Atendimento tradicional, com escuta e olhar para a mulher inteira.</p>
+  <div class="bento">
+    <div class="card big rv"><div class="ripple"><i></i><i></i><i></i><b></b></div><div class="n">Ginecologia</div><h3>Clínica &amp; Integrativa</h3><p>Saúde da mulher em todas as fases, unindo a medicina tradicional ao cuidado integrativo.</p></div>
+    <div class="card rv"><div class="n">Ortomolecular</div><h3>Medicina Ortomolecular</h3><p>Equilíbrio do organismo a partir de dentro.</p></div>
+    <div class="card rv"><div class="n">Laser</div><h3>Laserterapia Íntima</h3><p>Tratamento não invasivo para o seu conforto e bem-estar íntimo.</p></div>
+  </div>
+  <div class="info rv"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Presencial</b> em Campo Grande ou Barra Olímpica, ou <b>on-line</b>, de onde você estiver.</div></div>
+  <a class="btn rv" data-wa="Olá, Dra. Juçara! Gostaria de agendar uma consulta."><svg><use href="#wa-i"/></svg>Agendar consulta</a>
+</section>
+
+<section class="s" id="jornadas">
+  <div class="eyebrow rv">02 · Jornadas médicas</div>
+  <div class="plenna-logo rv"><img src="plenna.webp" alt="Plenna — Jornada de cuidados médicos personalizados voltados para a saúde da mulher, by Dra. Juçara Cezario"></div>
+  <p class="lead rv">Acompanhamentos completos e personalizados, pensados para cada momento da sua vida. Toque para saber mais.</p>
+  <div class="jlist">
+    <details class="jr rv"><summary><span class="tag">40+</span><div><b>Pausando em Alta Performance</b><small>Mulheres 40+ e menopausa</small></div><span class="pl">+</span></summary><div class="body">Para atravessar a menopausa com energia, saúde e autoestima, vivendo a sua melhor fase.<a class="btn sm" data-wa="Olá, Dra. Juçara! Quero saber mais sobre a jornada Pausando em Alta Performance (40+)."><svg><use href="#wa-i"/></svg>Quero essa jornada</a></div></details>
+    <details class="jr rv"><summary><span class="tag">♡</span><div><b>Pré-Gestando</b><small>Casais rumo a uma gestação saudável</small></div><span class="pl">+</span></summary><div class="body">Preparação do casal para a gestação, cuidando da saúde antes do positivo.<a class="btn sm" data-wa="Olá, Dra. Juçara! Quero saber mais sobre a jornada Pré-Gestando."><svg><use href="#wa-i"/></svg>Quero essa jornada</a></div></details>
+    <details class="jr rv"><summary><span class="tag">35+</span><div><b>Longevidade Feminina</b><small>Jornada integrativa a partir dos 35</small></div><span class="pl">+</span></summary><div class="body">Prevenção e cuidado integrativo para envelhecer com saúde, vitalidade e plenitude.<a class="btn sm" data-wa="Olá, Dra. Juçara! Quero saber mais sobre a Jornada da Longevidade Feminina."><svg><use href="#wa-i"/></svg>Quero essa jornada</a></div></details>
+    <details class="jr rv"><summary><span class="tag">E</span><div><b>EndoViver</b><small>Plano de cuidados para endometriose</small></div><span class="pl">+</span></summary><div class="body">Acompanhamento clínico para viver melhor com a endometriose.<a class="btn sm" data-wa="Olá, Dra. Juçara! Quero saber mais sobre o plano EndoViver."><svg><use href="#wa-i"/></svg>Quero essa jornada</a></div></details>
+  </div>
+</section>
+
+<section class="s" id="produtos">
+  <div class="eyebrow rv">03 · Produtos</div>
+  <h2 class="rv">Linha <em class="gold-text">O Poder de uma Fênix</em></h2>
+  <p class="lead rv">Escolha o seu produto e finalize a compra direto pelo WhatsApp.</p>
+
+  <div class="sub rv" id="intimus">
+    <img class="sublogo" src="intimus.webp" alt="Intimus Fênix">
+    <div><span class="new">Lançamento</span><h3>Intimus Fênix</h3><p>Linha premium de cuidados íntimos que respeita a fisiologia feminina em cada fase da vida.</p><b class="motto">Autocuidado íntimo não é tabu. É consciência.</b></div>
+  </div>
+  <div class="plist">
+    <details class="pc rv"><summary><img src="regenesis.webp" alt="Regenesis"><div><small>Sérum íntimo regenerador · 30 ml</small><b>Regenesis</b><span class="price">R$ 159,90</span></div><span class="pl">+</span></summary><div class="body">Com PDRN e exossomas: hidratação profunda, mais elasticidade e ação regeneradora, anti-inflamatória e calmante.<br><i>Indicado para:</i> ressecamento intenso, perda de elasticidade, mulheres 40+ e pós-emagrecimento acentuado.<a class="btn sm" data-wv="Olá! Quero comprar o Regenesis – Sérum Íntimo (R$ 159,90)."><svg><use href="#wa-i"/></svg>Comprar</a></div></details>
+    <details class="pc rv"><summary><img src="silk.webp" alt="Silk Intimate"><div><small>Deslizante íntimo hidratante · 30 g</small><b>Silk Intimate</b><span class="price">R$ 99,97</span></div><span class="pl">+</span></summary><div class="body">Conforto e segurança na intimidade. Hidratação vaginal e vulvar, sem fragrância, sem cor e à base de água.<br><i>Indicado para:</i> climatério, menopausa, puerpério e desconforto na relação íntima.<a class="btn sm" data-wv="Olá! Quero comprar o Silk Intimate (R$ 99,97)."><svg><use href="#wa-i"/></svg>Comprar</a></div></details>
+    <details class="pc rv"><summary><img src="mousse.webp" alt="Delicate Mousse"><div><small>Mousse de limpeza íntima · 140 ml</small><b>Delicate Mousse</b><span class="price">R$ 139,70</span></div><span class="pl">+</span></summary><div class="body">Limpeza suave da região íntima externa, que mantém o pH fisiológico e a microbiota equilibrada. Com prebióticos e camomila. Leve, fresca e confortável.<br><i>Indicado para:</i> higiene íntima diária, inclusive peles sensíveis.<a class="btn sm" data-wv="Olá! Quero comprar o Delicate Mousse (R$ 139,70)."><svg><use href="#wa-i"/></svg>Comprar</a></div></details>
+    <details class="pc rv"><summary><img src="repair.webp" alt="Repair"><div><small>Creme nutritivo anti-ox · 60 g</small><b>Repair</b><span class="price">R$ 149,70</span></div><span class="pl">+</span></summary><div class="body">Ação antioxidante, reparadora, calmante e reepitelizante, com exossomas, aloe vera e seed oil.<br><i>Indicado para:</i> pós-depilação, pós-laserterapia íntima, sensibilidade, assaduras e pele fragilizada.<a class="btn sm" data-wv="Olá! Quero comprar o Repair – Creme Reparador Íntimo (R$ 149,70)."><svg><use href="#wa-i"/></svg>Comprar</a></div></details>
+  </div>
+  <div class="kit rv">
+    <div class="kimgs"><img src="regenesis.webp" alt=""><img src="mousse.webp" alt=""><img src="repair.webp" alt=""><img src="silk.webp" alt=""></div>
+    <small>Coleção completa</small><h3>Uma experiência de autocuidado íntimo</h3>
+    <p>Delicate Mousse + Regenesis + Repair + Silk Intimate</p>
+    <div class="kp"><s>R$ 549,27</s><b>R$ 499,90</b></div>
+    <a class="wa" data-wv="Olá! Quero comprar a Coleção Completa Intimus Fênix (R$ 499,90)."><svg><use href="#wa-i"/></svg><span>Quero a coleção completa</span></a>
+  </div>
+
+  <div class="sub rv" id="pausando" style="margin-top:40px">
+    <img class="sublogo" src="pausando.webp" alt="Fênix Pausando — chás e escalda-pés">
+    <div><h3>Fênix Pausando</h3><p>Chás e escalda-pés para transformar pequenos gestos em momentos de pausa e cuidado.</p></div>
+  </div>
+  <a class="ebook rv" href="ebook-momento-de-pausar.pdf" target="_blank" rel="noopener" download="Momento de Pausar - Dra. Jucara Cezario.pdf"><span class="free">Grátis</span><div><small>E-book</small><b>Momento de Pausar</b><p>Chás e escalda-pés no autocuidado feminino</p></div><span class="dl">↓</span></a>
+
+  <h4 class="rv">Chás · 5 blends</h4>
+  <div class="opts rv"><span><b>Folhas soltas</b> 30 g · R$ 29,70</span><span><b>Sachês</b> 15 × 2 g · R$ 39,90</span></div>
+  <div class="hs">
+    <div class="tc rv"><img src="cha-alvorecer.webp" alt="Chá Alvorecer"><small>☀ Ao acordar</small><b>Alvorecer</b><p>Capim-limão, gengibre, limão, pimenta-rosa e cúrcuma.</p><div class="tb"><a data-wv="Olá! Quero o chá Alvorecer em folhas soltas (R$ 29,70).">Folhas</a><a data-wv="Olá! Quero o chá Alvorecer em sachês (R$ 39,90).">Sachês</a></div></div>
+    <div class="tc rv"><img src="cha-vibrante.webp" alt="Chá Vibrante"><small>◐ Início da tarde</small><b>Vibrante</b><p>Chá preto, maçã, hibisco e anis-estrelado.</p><div class="tb"><a data-wv="Olá! Quero o chá Vibrante em folhas soltas (R$ 29,70).">Folhas</a><a data-wv="Olá! Quero o chá Vibrante em sachês (R$ 39,90).">Sachês</a></div></div>
+    <div class="tc rv"><img src="cha-florescer.webp" alt="Chá Florescer 40+"><small>◑ Final do dia</small><b>Florescer 40+</b><p>Sálvia, folha de amora, cidreira e hibisco.</p><div class="tb"><a data-wv="Olá! Quero o chá Florescer 40+ em folhas soltas (R$ 29,70).">Folhas</a><a data-wv="Olá! Quero o chá Florescer 40+ em sachês (R$ 39,90).">Sachês</a></div></div>
+    <div class="tc rv"><img src="cha-serenissima.webp" alt="Chá Sereníssima"><small>☾ Antes de dormir</small><b>Sereníssima</b><p>Hortelã-pimenta, lavanda, camomila, verbena e maçã.</p><div class="tb"><a data-wv="Olá! Quero o chá Sereníssima em folhas soltas (R$ 29,70).">Folhas</a><a data-wv="Olá! Quero o chá Sereníssima em sachês (R$ 39,90).">Sachês</a></div></div>
+    <div class="tc rv"><img src="cha-feminino.webp" alt="Chá Feminino"><small>♡ Qualquer hora</small><b>Feminino</b><p>Erva-doce, funcho, laranja e cravo-da-índia.</p><div class="tb"><a data-wv="Olá! Quero o chá Feminino em folhas soltas (R$ 29,70).">Folhas</a><a data-wv="Olá! Quero o chá Feminino em sachês (R$ 39,90).">Sachês</a></div></div>
+  </div>
+
+  <h4 class="rv">Escalda-pés · 25 g · R$ 23,00</h4>
+  <div class="eps">
+    <a class="ep rv" data-wv="Olá! Quero o escalda-pés Aconchego (R$ 23,00)."><img src="ep-aconchego.webp" alt="Escalda-pés Aconchego"><b>Aconchego</b><p>Mirra, jatobá e sálvia</p><span>Comprar →</span></a>
+    <a class="ep rv" data-wv="Olá! Quero o escalda-pés Conforto (R$ 23,00)."><img src="ep-conforto.webp" alt="Escalda-pés Conforto"><b>Conforto</b><p>Sal grosso, eucalipto e alecrim</p><span>Comprar →</span></a>
+    <a class="ep rv" data-wv="Olá! Quero o escalda-pés Descanso (R$ 23,00)."><img src="ep-descanso.webp" alt="Escalda-pés Descanso"><b>Descanso</b><p>Sal de Epsom, lavanda, camomila e louro</p><span>Comprar →</span></a>
+  </div>
+
+  <div class="soon rv"><div><small>Em breve · grátis</small><b>Guia de Autocuidado</b></div><div><small>Em breve</small><b>Fênix Star · Óculos</b></div></div>
+</section>
+
+<section class="s" id="livros">
+  <div class="eyebrow rv">04 · Livros</div>
+  <div class="sub rv"><img class="sublogo" src="book.webp" alt="Fênix Book — livros que inspiram"><div><h3>Fênix Book</h3><p>Livros físicos escritos pela Dra. Juçara Cezario. Peça o seu pelo WhatsApp.</p></div></div>
+  <div class="bk rv">
+    <div class="cover c1"><span>E de Repente<br>Pausei</span></div>
+    <div class="bi"><small>A jornada de transformação da mulher</small><h3>E de Repente Pausei</h3><span class="price">R$ 79,90</span>
+    <p>Um convite para mulheres que, com a chegada da menopausa ou das mudanças da vida, buscam se redescobrir e retomar o controle sobre sua saúde, sua autoestima e seus sonhos.</p>
+    <details><summary>Ler mais</summary><p>Com dicas práticas, reflexões emocionais e ações concretas, o livro ajuda a encarar a menopausa como um novo ciclo de possibilidades, superar os desafios do climatério e viver com mais confiança e prazer. Está na hora de pausar, para recomeçar.</p></details>
+    <a class="btn sm" data-wv="Olá! Quero comprar o livro E de Repente Pausei (R$ 79,90)."><svg><use href="#wa-i"/></svg>Comprar livro</a></div>
+  </div>
+  <div class="bk rv">
+    <div class="cover c2"><span>Nas Mãos<br>da Mulher<br>Fênix</span></div>
+    <div class="bi"><small>Esses pratos são meus ou colocaram nas minhas mãos?</small><h3>Nas Mãos da Mulher Fênix</h3><span class="price">R$ 79,90</span>
+    <p>Até quando você tentará sustentar a ilusão de dar conta de tudo? Um convite a fazer uma pausa corajosa e olhar com honestidade para aquilo que você vem carregando.</p>
+    <details><summary>Ler mais</summary><p>Unindo medicina integrativa, reflexão emocional e a experiência de quem viveu cada estação da vida, o livro traz 17 capítulos e um Caderno de Escolhas para reconhecer a carga mental invisível, escutar os sinais do corpo, construir limites com firmeza e afeto e descobrir que soltar o excesso é o início da verdadeira liberdade. Inaugura a série O Poder de uma Fênix.</p></details>
+    <a class="btn sm" data-wv="Olá! Quero comprar o livro Nas Mãos da Mulher Fênix (R$ 79,90)."><svg><use href="#wa-i"/></svg>Comprar livro</a></div>
+  </div>
+  <a class="wa rv" style="margin-top:14px" data-wv="Olá! Quero comprar os dois livros: E de Repente Pausei e Nas Mãos da Mulher Fênix."><svg><use href="#wa-i"/></svg><span>Quero os dois livros</span></a>
+</section>
+
+<div class="cta rv" id="cta">
+  <h2>Vamos começar o seu <em class="gold-text">novo ciclo?</em></h2>
+  <p>Consultas e jornadas: fale direto com a equipe da Dra. Juçara.</p>
+  <a class="wa" data-wa="Olá, Dra. Juçara! Vim pela bio do Instagram e gostaria de mais informações."><svg><use href="#wa-i"/></svg><span>Falar no WhatsApp</span></a>
+  <div class="num">Consultas: <b>(21) 99553-6548</b><br>Produtos e livros: <b>(21) 97997-6326</b></div>
+</div>
+
+<footer>
+  <img src="dj.webp" alt="Dra. Juçara Cezario">
+  Médica ginecologista · CRM 52602479 · RQE 17118<br>
+  <a href="https://www.instagram.com/drajucara/" target="_blank" rel="noopener">@drajucara</a> · <a href="https://www.drajucaracezario.com.br/" target="_blank" rel="noopener">drajucaracezario.com.br</a><br>
+  © 2026 · Todos os direitos reservados
+</footer>
+</main>
+
+<a class="fab" id="fab" data-wa="Olá, Dra. Juçara! Vim pela bio do Instagram e gostaria de mais informações." aria-label="WhatsApp"><svg><use href="#wa-i"/></svg></a>
+
+<script>
+const WA='5521995536548',WV='5521979976326';
+const link=(n,m)=>'https://wa.me/'+n+'?text='+encodeURIComponent(m);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=link(WA,a.dataset.wa);a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('[data-wv]').forEach(a=>{a.href=link(WV,a.dataset.wv);a.target='_blank';a.rel='noopener'});
+
+setTimeout(()=>{document.getElementById('intro').classList.add('out');document.body.classList.remove('lock');
+  setTimeout(()=>{document.getElementById('photo').classList.add('in');document.getElementById('name').classList.add('go')},350);
+  setTimeout(()=>document.getElementById('intro').remove(),1300)},2900);
+
+document.querySelectorAll('#name .line').forEach((ln,li)=>{
+  const tgt=ln.querySelector('em')||ln;const txt=tgt.textContent;tgt.textContent='';
+  [...txt].forEach((c,i)=>{const s=document.createElement('span');s.className='l';s.textContent=c;s.style.animationDelay=(.45+li*.25+i*.05)+'s';tgt.appendChild(s)});
+});
+
+const P=document.querySelector('[data-words]');
+(function wrap(node){[...node.childNodes].forEach(n=>{
+  if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim()){f.append(t);return}const s=document.createElement('span');s.className='w';s.textContent=t;f.append(s)});n.replaceWith(f)}
+  else if(n.nodeType===1&&n.namespaceURI!=='http://www.w3.org/2000/svg')wrap(n)})})(P);
+
+const fill=(id,arr)=>{let h='';for(let k=0;k<4;k++)arr.forEach(w=>h+=`<span>${w}</span><i>✦</i>`);document.getElementById(id).innerHTML=h};
+fill('t1',['Consultas','Jornadas Plenna','Intimus Fênix','Fênix Pausando','Fênix Book']);
+fill('t2',['Longevidade','Mulher 40+','Pré-gestação','Bem-estar','Protagonismo']);
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*.08)+'s';io.observe(el)});
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');
+  e.target.querySelectorAll('.w').forEach((w,i)=>setTimeout(()=>w.classList.add('lit'),i*120));so.unobserve(e.target)}}),{threshold:.4});
+so.observe(document.getElementById('stmt'));
+
+const fab=document.getElementById('fab'),cta=document.getElementById('cta');
+addEventListener('scroll',()=>{const c=cta.getBoundingClientRect();fab.classList.toggle('show',scrollY>500&&(c.bottom<0||c.top>innerHeight))},{passive:true});
+
+const ph=document.getElementById('photo');
+const tilt=(x,y)=>ph.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg)`;
+addEventListener('mousemove',e=>{const r=ph.getBoundingClientRect();if(r.bottom<0)return;tilt((e.clientX-r.left)/r.width-.5,(e.clientY-r.top)/r.height-.5)});
+addEventListener('deviceorientation',e=>{if(e.gamma==null)return;tilt(Math.max(-1,Math.min(1,e.gamma/30))*.5,Math.max(-1,Math.min(1,(e.beta-45)/30))*.5)});
+
+['.jr','.pc'].forEach(sel=>document.querySelectorAll(sel).forEach(d=>d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll(sel).forEach(o=>{if(o!==d)o.open=false})})));
+
+const cv=document.getElementById('embers'),cx=cv.getContext('2d');let W,H,parts=[];
+function rs(){W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio}rs();addEventListener('resize',rs);
+const cols=['201,150,63','194,106,53','233,199,123','163,38,44'];
+function spawn(y){return{x:Math.random()*W,y:y??H+10,r:(Math.random()*2+.6)*devicePixelRatio,vy:-(Math.random()*.55+.2)*devicePixelRatio,ph:Math.random()*6.28,c:cols[Math.random()*4|0],a:Math.random()*.45+.2}}
+for(let i=0;i<30;i++)parts.push(spawn(Math.random()*H));
+(function loop(t){cx.clearRect(0,0,W,H);parts.forEach((p,i)=>{p.y+=p.vy;p.x+=Math.sin(t/900+p.ph)*.35*devicePixelRatio;
+  const life=Math.min(1,p.y/H*1.4);cx.beginPath();cx.fillStyle=`rgba(${p.c},${p.a*life})`;cx.shadowColor=`rgba(${p.c},.8)`;cx.shadowBlur=8*devicePixelRatio;cx.arc(p.x,p.y,p.r,0,6.28);cx.fill();
+  if(p.y<-10)parts[i]=spawn()});requestAnimationFrame(loop)})(0);
+</script>
+</body>
+</html>
